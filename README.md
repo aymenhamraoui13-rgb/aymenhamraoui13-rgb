@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Aymen Hamraoui 👋
 
-<!--
-**aymenhamraoui13-rgb/aymenhamraoui13-rgb** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm learning Python, data analysis, and machine learning.
 
-Here are some ideas to get you started:
+## 🌱 What I'm learning
+- Python
+- Data analysis with pandas
+- Data visualization
+- Machine learning basics
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📂 My projects
+More projects coming soon!
+
+## 📫 Find me
+- GitHub: [@aymenhamraoui13-rgb](https://github.com/aymenhamraoui13-rgb)
